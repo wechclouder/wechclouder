@@ -1,43 +1,47 @@
- 👋 Hi, I'm WECHCLOUDER
+# 👋 Hi, I'm WECHCLOUDER
 
-🚀 **Python Developer | Telegram Bot Developer | SAMP / GTA SA Developer**
- 💼 Services
+🚀 **Python Developer | Telegram Bot Developer | Electron App Developer | SAMP / GTA SA Developer**
 
-* 🤖 Custom Telegram Bots
-* 🌐 Website Development
-* 📊 Web Scrapers & Automation
-* 💳 Payment Integrations
-* 🔗 API Integrations
-* ⚙️ Backend Development (Python)
-* 🚀 VPS/Server Deployment (24/7)
+💼 **Services**
 
- ⚡ Projects
+- 🤖 Custom Telegram Bots
+- 🌐 Website Development
+- 📊 Web Scrapers & Automation
+- 💳 Payment Integrations
+- 🔗 API Integrations
+- ⚙️ Backend Development (Python)
+- 🖥️ Desktop Applications (Electron, React, TypeScript)
+- 🚀 VPS / Server Deployment (24/7)
 
-* 🔥 Auto Promo System
-* 🔐 Auth Dialog System
-* 🎥 Telegram Parser Bot
-* 🛒 Custom Client Projects
+⚡ **Projects**
 
-## 🧰 Tech Stack
+- 🎮 **WECH MACRO** — Windows desktop application built with Electron, React and TypeScript
+- 🔥 Auto Promo System
+- 🔐 Auth Dialog System
+- 🎥 Telegram Parser Bot
+- 🛒 Custom Client Projects
 
-* Python
-* Aiogram
-* FastAPI / Flask
-* SQLite / PostgreSQL
-* Selenium / Playwright
-* Lua (MoonLoader)
-* CLEO / ASI
-* GTA SA Modding
+🧰 **Tech Stack**
 
- 📬 Contact
+- Python
+- Aiogram
+- FastAPI / Flask
+- SQLite / PostgreSQL
+- Selenium / Playwright
+- JavaScript / TypeScript
+- React / Electron
+- HTML / CSS
+- Lua (MoonLoader)
+- CLEO / ASI
+- GTA SA Modding
+- Git / GitHub
 
-📩 Instagram: @goahtwedayoungceo
+📬 **Contact**
 
-Open for freelance work and custom projects.
+📩 Instagram: @goahtwedayoungceo  
+🔗 Telegram: https://t.me/GITHUBWECH
 
+💻 Open for freelance work and custom projects.
 
-  *cheats, micros !_! 2$
+*cheats, macros & automation — from $2*
 
----
-
-TGK:https://t.me/GITHUBWECH
