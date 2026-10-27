@@ -1,7 +1,4 @@
-# 👋 Hi, I'm WECHCLOUDER
-
 🚀 **Python Developer | Telegram Bot Developer | Electron App Developer | SAMP / GTA SA Developer**
-
 💼 **Services**
 
 - 🤖 Custom Telegram Bots
